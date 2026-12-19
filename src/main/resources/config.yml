@@ -1,0 +1,28 @@
+simplex:
+  host: "127.0.0.1"
+  port: 5226
+  group-id: "1"
+
+reconnect:
+  interval-seconds: 120
+
+inbound:
+  # When true, only relay events whose groupId matches simplex.group-id.
+  # If the SimpleX event doesn't contain a readable groupId, it is skipped.
+  filter-to-configured-group: true
+  ignore-bot-sent-messages: true
+
+features:
+  chat: true
+  join: true
+  quit: true
+  death: true
+  advancements: true
+
+formats:
+  minecraft-to-simplex: "[Minecraft] {player}: {message}"
+  simplex-to-minecraft: "&b[#] &f{name}&7: &r{message}"
+  join: "[Minecraft] {player} joined the server"
+  quit: "[Minecraft] {player} left the server"
+  death: "[Minecraft] {message}"
+  advancement: "[Minecraft] {player} earned the advancement {advancement}"

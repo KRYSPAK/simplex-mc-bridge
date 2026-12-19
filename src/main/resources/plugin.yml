@@ -1,0 +1,17 @@
+name: simplex-mc-bridge
+version: 1.0.0
+main: com.kryspak.simplexmcbridge.SimplexMcBridge
+api-version: '1.20'
+author: KRYSPAK
+description: Minecraft and SimpleX Chat bridge
+
+commands:
+  simplexbridge:
+    description: Manage the SimpleX bridge
+    usage: /simplexbridge <status|reconnect|reload>
+    permission: simplexmcbridge.admin
+
+permissions:
+  simplexmcbridge.admin:
+    description: Allows administration of the SimpleX bridge
+    default: op
