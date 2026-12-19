@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/KRYSPAK/simplex-mc-bridge/refs/heads/main/SimplexBridge_banner.png" />
+  <img src="SimplexBridge_banner.png" />
 </p>
 
 ---
@@ -20,7 +20,7 @@ A Minecraft plugin that connects in-game chat with a SimpleX group chat. It uses
 - Java version required by your server and plugin
 
 ### Installation
-1. Download the plugin JAR from the project's releases.
+1. Download the plugin JAR from the project's [releases](https://github.com/KRYSPAK/simplex-mc-bridge/releases/latest).
 2. Place it in your servers `plugins` folder.
 3. Configure the SimpleX Terminal CLI WebSocket connection and plugin settings.
 4. Restart the server.
@@ -87,6 +87,6 @@ Start the WebSocket server by `simplex-chat -p 5226`
 
 ---
 
-<img src="https://raw.githubusercontent.com/KRYSPAK/simplex-mc-bridge/refs/heads/main/SimplexBridge.png" align="left"/>
+<img src="SimplexBridge.png" align="left"/>
 SimpleX Minecraft Bridge<br>
 <a href="https://github.com/KRYSPAK/simplex-mc-bridge">github.com/KRYSPAK/simplex-mc-bridge</a>
